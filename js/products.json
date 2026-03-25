@@ -1,0 +1,57 @@
+[
+    {
+        "id": "at2040",
+        "name": "Audio Technica AT2040",
+        "brand": "Audio Technica",
+        "type": "Dynamic",
+        "price": 99,
+        "polar_pattern": "Hypercardioid",
+        "connection": "XLR",
+        "frequency_response": "20Hz - 20kHz",
+        "uses": ["Podcasting", "Voiceover", "Streaming", "Home Studio"]
+    },
+    {
+        "id": "zdm1",
+        "name": "Zoom ZDM-1",
+        "brand": "Zoom",
+        "type": "Dynamic",
+        "price": 49,
+        "polar_pattern": "Supercardioid",
+        "connection": "XLR",
+        "frequency_response": "50Hz - 16kHz",
+        "uses": ["Podcasting", "Streaming", "Voiceover"]
+    },
+    {
+        "id": "nt1",
+        "name": "RODE NT1 (5th Gen)",
+        "brand": "RODE",
+        "type": "Condenser",
+        "price": 249,
+        "polar_pattern": "Cardioid",
+        "connection": "XLR",
+        "frequency_response": "20Hz - 20kHz",
+        "uses": ["Studio Recording", "Vocals", "Acoustic Instruments", "Podcasting"]
+    },
+    {
+        "id": "procaster",
+        "name": "RODE ProCaster",
+        "brand": "RODE",
+        "type": "Dynamic",
+        "price": 229,
+        "polar_pattern": "Supercardioid",
+        "connection": "XLR",
+        "frequency_response": "75Hz - 18kHz",
+        "uses": ["Broadcast", "Podcasting", "Streaming", "Voiceover"]
+    },
+    {
+        "id": "tlm103",
+        "name": "Neumann TLM 103",
+        "brand": "Neumann",
+        "type": "Condenser",
+        "price": 1099,
+        "polar_pattern": "Cardioid",
+        "connection": "XLR",
+        "frequency_response": "20Hz - 20kHz",
+        "uses": ["Professional Studio Recording", "Vocals", "Orchestral Recording"]
+    }
+]

@@ -1,0 +1,32 @@
+@media only screen and (min-width: 35rem) {
+
+    /* Nav: 3 columns — 5 items gives a clean 3+2 split, reset orphan fix */
+    #product-nav {
+        grid-template-columns: 1fr 1fr 1fr;
+    }
+
+    .nav-btn:last-child {
+        grid-column: auto;
+        max-width: 100%;
+        margin: 0;
+    }
+
+    .nav-btn {
+        font-size: 0.85rem;
+    }
+
+    /* Product card: image and info side by side */
+    .product-card {
+        display: flex;
+        flex-direction: row;
+        gap: 2rem;
+        align-items: flex-start;
+    }
+
+    .product-img {
+        width: 260px;
+        flex-shrink: 0;
+        margin: 0;
+    }
+
+} /* end media query*/

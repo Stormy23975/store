@@ -1,0 +1,138 @@
+/* Prevent adjustments of font size after orientation changes in IE on Windows Phone and in iOS.  */
+html {-webkit-text-size-adjust: 100%; -ms-text-size-adjust: 100%;}
+
+/*  apply a natural box layout model to all elements  */
+* { -moz-box-sizing: border-box; -webkit-box-sizing: border-box; box-sizing: border-box; }
+
+
+/* ---- GLOBAL ---- */
+body {
+    margin: 0;
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background-color: #f4f4f4;
+    color: #222;
+}
+
+h1, h2 {
+    margin-top: 0;
+}
+
+
+/* ---- HEADER ---- */
+header {
+    background-color: #1a1a2e;
+    color: #fff;
+    text-align: center;
+    padding: 1.5rem 1rem;
+}
+
+header h1 {
+    font-size: 2rem;
+    margin-bottom: 0.25rem;
+}
+
+.tagline {
+    margin: 0;
+    font-size: 1rem;
+    color: #aaa;
+}
+
+
+/* ---- NAVIGATION ---- */
+#product-nav {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 0.5rem;
+    padding: 1rem;
+    background-color: #1a1a2e;
+}
+
+.nav-btn {
+    width: 100%;
+    padding: 0.75rem 0.5rem;
+    background-color: #2d4a8a;
+    color: #ffffff;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 0.8rem;
+    text-align: center;
+    transition: background-color 0.2s;
+}
+
+.nav-btn:hover {
+    background-color: #0f3460;
+}
+
+/* Center a lone last item in the 2-column grid */
+.nav-btn:last-child {
+    grid-column: 1 / -1;
+    max-width: 50%;
+    margin: 0 auto;
+}
+
+.nav-btn.active {
+    background-color: #e94560;
+    color: #fff;
+    font-weight: 600;
+}
+
+
+/* ---- MAIN CONTENT ---- */
+#product-display {
+    padding: 1.5rem 1rem;
+}
+
+.product-card {
+    background-color: #fff;
+    border-radius: 8px;
+    padding: 1.5rem;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+.product-img {
+    width: 100%;
+    max-width: 400px;
+    display: block;
+    margin: 0 auto 1.5rem;
+    border-radius: 6px;
+    object-fit: contain;
+}
+
+.product-info h2 {
+    font-size: 1.4rem;
+    margin-bottom: 0.25rem;
+}
+
+.product-price {
+    font-size: 1.6rem;
+    font-weight: 700;
+    color: #e94560;
+    margin: 0.25rem 0 1rem;
+}
+
+.uses-label {
+    font-weight: 600;
+    margin-bottom: 0.25rem;
+}
+
+.uses-list {
+    margin: 0;
+    padding-left: 1.25rem;
+}
+
+.uses-list li {
+    margin-bottom: 0.25rem;
+}
+
+
+/* ---- FOOTER ---- */
+footer {
+    text-align: center;
+    padding: 1rem;
+    background-color: #1a1a2e;
+    color: #aaa;
+    font-size: 0.85rem;
+    margin-top: 2rem;
+}
+

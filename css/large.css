@@ -1,0 +1,47 @@
+@media only screen and (min-width: 60rem) {
+
+    /* Nav: 4 columns — re-center the lone 5th item */
+    #product-nav {
+        grid-template-columns: 1fr 1fr 1fr 1fr;
+        padding: 1rem 2rem;
+    }
+
+    .nav-btn:last-child {
+        grid-column: 1 / -1;
+        max-width: 25%;
+        margin: 0 auto;
+    }
+
+    .nav-btn {
+        font-size: 0.9rem;
+    }
+
+    /* Wider hero */
+    .hero {
+        min-height: 320px;
+    }
+
+    .hero h1 {
+        font-size: 3rem;
+    }
+
+    .tagline {
+        font-size: 1.15rem;
+    }
+
+    /* Constrain and center the product display */
+    #product-display {
+        max-width: 900px;
+        margin: 0 auto;
+        padding: 2rem 1rem;
+    }
+
+    .product-img {
+        width: 340px;
+    }
+
+    .product-info h2 {
+        font-size: 1.7rem;
+    }
+
+} /* end media query*/
