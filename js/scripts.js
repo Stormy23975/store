@@ -31,7 +31,7 @@ function buildNav(products) {
         myNav.appendChild(btn)
     }
 }
-
+// comment
 
 // display the full details for one product
 function displayProduct(product) {
